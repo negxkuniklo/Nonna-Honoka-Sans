@@ -1,36 +1,43 @@
-FONTLOG for NonnaSansJPEO
+FONTLOG for Nonna Honoka Sans
 
-This file provides detailed information on the NonnaSansJPEO Font Software.
-This information should be distributed along with the NonnaSansJPEO fonts and
-any derivative works.
+This file provides detailed information on the Nonna Honoka Sans Font Software.
+This information should be distributed along with the Nonna Honoka Sans fonts
+and any derivative works.
 
 Basic Font Information
 
-NonnaSansJPEO is a modified derivative of Honoka Shin Maru-Gothic (v2.110),
-which itself is derived from Source Han Sans. It adds the Esperanto
-circumflex letters (Ĉ, ĉ, Ĝ, ĝ, Ĥ, ĥ, Ĵ, ĵ, Ŝ, ŝ) matching the rounded
-design of the base font (alongside the existing Ŭ, ŭ), and adjusts the
-vertical metrics for tighter, balanced line spacing on the web and in UI.
+Nonna Honoka Sans (formerly NonnaSansJPEO) is a modified derivative of Honoka
+Shin Maru-Gothic (v2.110), which itself is derived from Source Han Sans. It adds
+the Esperanto circumflex letters (Ĉ, ĉ, Ĝ, ĝ, Ĥ, ĥ, Ĵ, ĵ, Ŝ, ŝ) matching the
+rounded design of the base font (alongside the existing Ŭ, ŭ), disambiguates
+confusable alphanumeric characters (0/O and 1/I/l), and adjusts the vertical
+metrics for tighter, balanced line spacing on the web and in UI.
 
 ChangeLog
 
-2026-12-08  Version 1.210
+2026-12-25  Version 2.000
+- Renamed font family and project from "NonnaSansJPEO" to "Nonna Honoka Sans"
+  (PostScript name: NonnaHonokaSans-Regular; files: NonnaHonokaSans.*).
+- Updated internal name/CFF metadata, CSS, documentation, and preview assets.
+- Rebuilt OTF, TTF, and WOFF2 as Version 2.000.
+
+2026-12-08  Version 1.210 (NonnaSansJPEO)
 - Fixed 30 box-drawing glyphs (U+2500..U+252B, including ─ ━ ┌ └ ├ ┤) that were
   incorrectly rotated 90 degrees in the upstream base font.
 - Rebuilt OTF, TTF, and WOFF2.
 
-2026-12-08  Version 1.200
+2026-12-08  Version 1.200 (NonnaSansJPEO)
 - Changed '0' (U+0030) from dotted zero to slashed zero (cleanly unioned contour).
 - Added matching slashed zero to fullwidth '０' (U+FF10).
 - Rebuilt OTF, TTF, and WOFF2.
 
-2026-12-08  Version 1.100
+2026-12-08  Version 1.100 (NonnaSansJPEO)
 - Customized '0' (U+0030) with a centered circular dot to distinguish from 'O'.
 - Customized 'I' (U+0049) with rounded top and bottom serifs.
 - Customized 'l' (U+006C) with a pronounced rounded bottom-right tail (no top serif).
 - Rebuilt OTF, TTF, and WOFF2.
 
-2026-12-08  Version 1.000
+2026-12-08  Version 1.000 (NonnaSansJPEO)
 - Derived from Honoka Shin Maru-Gothic (ver.2.110) under SIL OFL 1.1.
 - Added Esperanto glyphs: Ĉ (U+0108), ĉ (U+0109), Ĝ (U+011C), ĝ (U+011D),
   Ĥ (U+0124), ĥ (U+0125), Ĵ (U+0134), ĵ (U+0135), Ŝ (U+015C), ŝ (U+015D),

@@ -1,5 +1,5 @@
-NonnaSansJPEO
-Copyright (c) 2026 NonnaSansJPEO Project
+Nonna Honoka Sans
+Copyright (c) 2026 Nonna Honoka Sans Project
 Based on Honoka Shin Maru-Gothic (ほのか新丸ゴシック ver.2.110) by HONOKA Project
 Source Han Sans: Copyright 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
 
